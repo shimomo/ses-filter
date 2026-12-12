@@ -108,4 +108,4 @@ pnpm test:e2e                           # 拡張機能を読み込んだ E2E テ
 
 ## ライセンス
 
-SES フィルターは [MIT license](LICENSE) の元で公開されています。
+SES フィルターは [MIT license](LICENSE) の下で公開されています。
